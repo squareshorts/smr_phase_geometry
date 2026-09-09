@@ -1,0 +1,26 @@
+﻿{
+  "title": "Time-resolved phase geometry of sensorimotor EEG in neurofeedback-trained and control operators",
+  "upload_type": "software",
+  "description": "De-identified derived results, validated EEG preprocessing and phase-geometry implementations, frozen configuration, and numerical validation code accompanying the manuscript.",
+  "creators": [
+    {"name": "Cescon de Souza, Suzana"},
+    {"name": "de Oliveira Bastos, Caio"},
+    {"name": "Gonsales da Silva, Arthur"},
+    {"name": "Dias Paes, Thaísse"},
+    {"name": "Viademonte, Sergio Ivan"},
+    {"name": "Quintão Siravenha, Ana Carolina"},
+    {"name": "Duarte Gomes, Bruno"},
+    {"name": "Pereira, Antonio"}
+  ],
+  "version": "1.0.0",
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "EEG",
+    "neurofeedback",
+    "phase geometry",
+    "Hankel-DMD",
+    "sensorimotor rhythm",
+    "nonlinear dynamics"
+  ]
+}

@@ -1,0 +1,30 @@
+﻿cff-version: 1.2.0
+message: "If you use these materials, please cite the associated manuscript and software archive."
+title: "Time-resolved phase geometry of sensorimotor EEG in neurofeedback-trained and control operators"
+type: software
+version: 1.0.0
+repository-code: "https://github.com/squareshorts/smr_phase_geometry"
+authors:
+  - family-names: "Cescon de Souza"
+    given-names: "Suzana"
+  - family-names: "de Oliveira Bastos"
+    given-names: "Caio"
+  - family-names: "Gonsales da Silva"
+    given-names: "Arthur"
+  - family-names: "Dias Paes"
+    given-names: "Thaísse"
+  - family-names: "Viademonte"
+    given-names: "Sergio Ivan"
+  - family-names: "Quintão Siravenha"
+    given-names: "Ana Carolina"
+  - family-names: "Duarte Gomes"
+    given-names: "Bruno"
+  - family-names: "Pereira"
+    given-names: "Antonio"
+keywords:
+  - EEG
+  - neurofeedback
+  - phase geometry
+  - Hankel-DMD
+  - sensorimotor rhythm
+  - nonlinear dynamics

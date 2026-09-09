@@ -1,0 +1,50 @@
+# Locked Benchmark-session phase-geometry specification.
+# This mirrors scripts/28_benchmark_phase_geometry.py and the validated
+# real-data implementation in scripts/15_nonlinear_dynamics_extraction.py.
+
+sampling:
+  sfreq_hz: 300
+
+time_windows:
+  descriptor_window_sec: 180
+  epoch_sec: 2
+  epoch_step_sec: 1
+  epoch_overlap_percent: 50
+  physical_recording_edge_guard_sec: 10
+  primary_elapsed_minutes: 15
+
+phase_geometry:
+  koopman_mode_hz: [12, 15]
+  embedding_delay_samples_tau: 10
+  embedding_dimension_m: 5
+  local_gradient_neighbors_k: 10
+  coherence_radius_high_gradient_threshold: "3 * median(|grad phi_hat|)"
+  primary_descriptor: "Gini(|grad phi_hat|)"
+  secondary_descriptors:
+    - "phase-coherence radius r_c/D"
+    - "DMD modal decay per cycle"
+
+preprocessing:
+  analysis_filter_hz: [0.5, 45]
+  jump_annotation_threshold_uv: 500
+  jump_annotation_min_duration_sec: 0.005
+  epoch_peak_to_peak_reject_uv: 150
+  epoch_flat_reject_uv: 0.01
+  scalp_reference: average
+  mastoids_excluded_from_reference: true
+  ica:
+    method: extended_infomax
+    random_state: 97
+    fit_filter_hz: [1, 100]
+    notch_hz: 60
+    artifact_probability_min: 0.90
+    brain_probability_max: 0.05
+
+inference:
+  primary_unit: participant_slope
+  primary_group_allocation_count: 495
+  secondary_holm_family_size: 2
+  transfer_outcomes:
+    - resting_C3_SMR_change
+    - validated_PAC_change
+  transfer_holm_family_size: 2

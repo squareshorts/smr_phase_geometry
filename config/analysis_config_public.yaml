@@ -1,0 +1,78 @@
+﻿# SMR Neurofeedback Reanalysis Configuration
+
+# Channel Strategy
+channels:
+  primary: C3
+  secondary:
+    - C4
+  topography_threshold: 0.05 # Multiple-comparison corrected
+
+# Frequency Bands
+bands:
+  delta: [0.5, 4.0]
+  theta: [4.0, 8.0]
+  alpha: [8.0, 12.0]
+  smr: [12.0, 15.0]
+  beta: [15.0, 20.0]
+  high_beta: [20.0, 30.0]
+
+# Preprocessing (MNE-based)
+preprocessing:
+  filtering:
+    highpass_freq: 0.5
+    lowpass_freq: 45.0
+    # Notch removed from analysis copy since lowpass is 45Hz. ICA training copy will use 1-100Hz and notch.
+  ica:
+    method: "infomax"
+    fit_params:
+      extended: true
+    random_state: 97
+    max_iter: "auto"
+    fit_highpass: 1.0 # High-pass filter for ICA fitting
+    fit_lowpass: 100.0
+    rejection:
+      use_icalabel: true
+      # Documented analysis-policy thresholds
+      thresholds:
+        high_confidence_artifact: 0.90 # Candidate for exclusion if morphology matches
+        intermediate_review: 0.70      # Mandatory manual review
+        brain_dominant: 0.70           # Retain by default
+  reference:
+    primary: "average" # Initial choice, pending channel availability confirmation
+    sensitivity: "Pz" # Pz was the online reference
+  artifact_rejection:
+    # 1. Amplitude Jump Detection (consecutive samples)
+    jump_detection:
+      method: "annotate_amplitude"
+      jump_threshold_uv: 500.0 # High threshold to catch abrupt discontinuities, not epochs
+      min_duration: 0.005
+    # 2. Epoch/Segment Level Rejection (Applied prior to spectral analysis)
+    segment_rejection:
+      peak_to_peak_threshold_uv: 150.0
+      flat_threshold_uv: 0.01
+
+# PSD / Welch Estimation
+welch:
+  window_sec: 2.0
+  overlap_percent: 50.0
+  taper: "hann"
+
+# Phase-Amplitude Coupling (PAC)
+pac:
+  method: "mi" # Modulation Index
+  phase_band: [0.5, 4.0]
+  amp_band: [12.0, 15.0]
+  n_bins: 18
+  min_duration_sec: 120.0 # Equal-duration threshold
+  n_surrogates: 200
+
+# Statistics
+statistics:
+  primary_estimand: "ANCOVA: post ~ group + baseline"
+  covariance_estimator: "HC3"
+  sensitivity_analyses:
+    - "Permutation group difference"
+    - "Change score: post - pre"
+    - "Leave-one-subject-out ANCOVA"
+    - "Equal-duration (e.g. 179s or 120s) reanalysis"
+    - "Reference sensitivity (Pz vs Average)"
