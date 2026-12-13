@@ -1,42 +1,42 @@
 {
-    "title":  "Time-resolved phase geometry of sensorimotor EEG in neurofeedback-trained and control operators",
-    "upload_type":  "software",
-    "description":  "De-identified derived results, validated EEG preprocessing and phase-geometry implementations, frozen configuration, and numerical validation code accompanying the manuscript.",
-    "creators":  [
-                     {
-                         "name":  "Cescon de Souza, Suzana"
-                     },
-                     {
-                         "name":  "de Oliveira Bastos, Caio"
-                     },
-                     {
-                         "name":  "Gonsales da Silva, Arthur"
-                     },
-                     {
-                         "name":  "Dias Paes, Thaísse"
-                     },
-                     {
-                         "name":  "Viademonte, Sergio Ivan"
-                     },
-                     {
-                         "name":  "Quintão Siravenha, Ana Carolina"
-                     },
-                     {
-                         "name":  "Duarte Gomes, Bruno"
-                     },
-                     {
-                         "name":  "Pereira, Antonio"
-                     }
-                 ],
-    "version":  "1.0.0",
-    "access_right":  "open",
-    "license":  "mit",
-    "keywords":  [
-                     "EEG",
-                     "neurofeedback",
-                     "phase geometry",
-                     "Hankel-DMD",
-                     "sensorimotor rhythm",
-                     "nonlinear dynamics"
-                 ]
+  "title": "SMR neurofeedback research: phase geometry and effective reinforcement constraints",
+  "upload_type": "software",
+  "description": "Reproducibility materials for retrospective analyses of sensorimotor EEG and multiband neurofeedback. Version 2.0.0 adds observed joint-criterion state counts, sustained-window failure allocation, held-out reward estimation, whole-scalp EEG analysis, and a qualified historical resting-EEG comparison. Raw recordings and identifying mappings are excluded. The version 1.0.0 phase-geometry study is preserved.",
+  "creators": [
+    {
+      "name": "Cescon de Souza, Suzana"
+    },
+    {
+      "name": "de Oliveira Bastos, Caio"
+    },
+    {
+      "name": "Gonsales da Silva, Arthur"
+    },
+    {
+      "name": "Dias Paes, Thaísse"
+    },
+    {
+      "name": "Viademonte, Sergio Ivan"
+    },
+    {
+      "name": "Quintão Siravenha, Ana Carolina"
+    },
+    {
+      "name": "Duarte Gomes, Bruno"
+    },
+    {
+      "name": "Pereira, Antonio"
+    }
+  ],
+  "version": "2.0.0",
+  "access_right": "open",
+  "license": "mit",
+  "keywords": [
+    "EEG",
+    "neurofeedback",
+    "sensorimotor rhythm",
+    "reinforcement contingency",
+    "temporal dependence",
+    "threshold occupancy"
+  ]
 }

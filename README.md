@@ -1,4 +1,14 @@
-﻿# Time-resolved phase geometry of sensorimotor EEG
+# SMR neurofeedback research
+
+## Version 2.0.0 — Effective reinforcement constraints in multiband sensorimotor rhythm neurofeedback
+
+The current study examines actual active-training EEG and BrainAvatar feedback records across 64 scheduled training periods. See [`reinforcement_constraints/README.md`](reinforcement_constraints/README.md) for results, data access, and executable reproduction instructions. The new historical resting-EEG comparison offers partial physiological corroboration, not external controller validation.
+
+The original phase-geometry materials remain below for historical provenance and are not evidence supporting the new study. The published v1.0.0 release is unchanged. The earlier trained and control benchmark recordings were collected at different assessment stages; their contrast should not be interpreted as a matched treatment effect.
+
+---
+
+# Time-resolved phase geometry of sensorimotor EEG
 
 Reproducibility materials for the manuscript:
 

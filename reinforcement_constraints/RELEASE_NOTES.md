@@ -1,0 +1,5 @@
+# v2.0.0 - Effective reinforcement constraints in multiband SMR neurofeedback
+
+This release adds reproducibility materials for a new retrospective analysis of active neurofeedback EEG and BrainAvatar feedback records. It includes the joint-criterion occupancy and sustained-window decomposition across 64 training periods; leave-one-participant-out contemporaneous reward estimation; 19-site EEG analyses; and a qualified historical resting-EEG comparison with filter, reference and artifact sensitivity analyses.
+
+The public package contains de-identified derived state counts and spectral summaries, executable Python analysis and figure-generation code, frozen numerical results, and verification of the reported statistical quantities. Raw EEG, original controller traces, original participant identifiers, filenames and crosswalks are excluded. The historical association offers partial physiological corroboration; it does not validate the controller or demonstrate a generalizable joint-gate deficit. Earlier phase-geometry materials are preserved as the version 1.0.0 study.
