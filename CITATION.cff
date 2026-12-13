@@ -1,8 +1,8 @@
-﻿cff-version: 1.2.0
+cff-version: 1.2.0
 message: "If you use these materials, please cite the associated manuscript and software archive."
-title: "Time-resolved phase geometry of sensorimotor EEG in neurofeedback-trained and control operators"
+title: "SMR neurofeedback research: phase geometry and effective reinforcement constraints"
 type: software
-version: 1.0.0
+version: 2.0.0
 repository-code: "https://github.com/squareshorts/smr_phase_geometry"
 authors:
   - family-names: "Cescon de Souza"
@@ -24,7 +24,7 @@ authors:
 keywords:
   - EEG
   - neurofeedback
-  - phase geometry
-  - Hankel-DMD
   - sensorimotor rhythm
-  - nonlinear dynamics
+  - reinforcement contingency
+  - temporal dependence
+  - threshold occupancy
